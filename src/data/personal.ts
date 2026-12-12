@@ -3,7 +3,7 @@ export const EXPERIENCE_START_YEAR = 2023;
 export const personal = {
   name: 'anas hossam',
   greeting: "welcome, it's me",
-  title: "a front end & react native developer",
+  title: "a front end engineer & react native developer",
   mission:
     'My Mission is to Design a Website that Inspire You and Your Audience.',
   aboutParagraph1:

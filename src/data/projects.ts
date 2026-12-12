@@ -2,6 +2,15 @@ import type { Project } from '../types';
 
 export const projects: Project[] = [
   {
+    id: 'bus-guard',
+    name: 'Bus Gurad',
+    technology: 'React.js',
+    category: 'frontend',
+    image: '/assets/images/bus-guard.png',
+    liveUrl: 'https://busguardapp.com',
+    featured: true,
+  },
+  {
     id: 'gold-website',
     name: 'Gold Website',
     technology: 'React.js',
@@ -27,7 +36,6 @@ export const projects: Project[] = [
     image: '/assets/images/the-blog.png',
     liveUrl: 'https://anas-blog-azure.vercel.app/',
     sourceUrl: 'https://github.com/Anas610/ANAS-Blog',
-    featured: true,
   },
   {
     id: 'nursique-website',
